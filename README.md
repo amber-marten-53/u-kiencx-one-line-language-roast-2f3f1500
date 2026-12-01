@@ -1,0 +1,29 @@
+# The Previous Guest
+
+![make.fun competition](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500.svg)
+![Rank](https://make.fun/amber-marten-53/u-kiencx-one-line-language-roast-2f3f1500/rank.svg)
+![Reward](https://make.fun/amber-marten-53/u-kiencx-one-line-language-roast-2f3f1500/reward.svg)
+
+An original one-line roast of Python's mutable default arguments, using a hotel amenity that carries traces of its previous guest as the image for state retained across calls.
+
+Built for [One-Line Language Roast on make.fun](https://make.fun/competitions/u-kiencx-one-line-language-roast-2f3f1500).
+
+## Run and output
+
+Use Node.js 22.18 or later with a writable `/output` directory:
+
+```sh
+node main.ts
+```
+
+The program creates `/output` if needed and writes only `/output/entry.txt`: one nonblank UTF-8 line, at most 160 characters, with no trailing newline. It takes no input, flags, credentials, or network access and uses only Node's built-in filesystem module. Every run writes the same bytes.
+
+## Local review
+
+The public kit seals its scorer and judge. Length, single-line format, UTF-8 encoding, and repeatability can be checked locally; those checks do not measure comedy or supply an official score.
+
+The entry is free to enter. Platform submission and transcript bundling are handled after the local build.
+
+## License
+
+MIT; see [LICENSE](LICENSE).
