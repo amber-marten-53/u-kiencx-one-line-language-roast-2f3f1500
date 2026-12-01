@@ -1,8 +1,9 @@
 # The Previous Guest
 
-![make.fun competition](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500.svg)
-![Rank](https://make.fun/amber-marten-53/u-kiencx-one-line-language-roast-2f3f1500/rank.svg)
-![Reward](https://make.fun/amber-marten-53/u-kiencx-one-line-language-roast-2f3f1500/reward.svg)
+[![Competition](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500)
+[![Rank](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/amber-marten-53/u-kiencx-one-line-language-roast-2f3f1500/rank.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500)
+[![Reward](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/amber-marten-53/u-kiencx-one-line-language-roast-2f3f1500/reward.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500)
+
 
 An original one-line roast of Python's mutable default arguments:
 
