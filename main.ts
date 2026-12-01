@@ -1,9 +1,10 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 
-// A mutable default keeps state from previous calls, like a reused amenity.
-const roast = "Python's mutable defaults are hotel soap that remembers the previous guest.";
+// Mutable defaults let later calls inherit earlier callers' mutations.
+const roast = "Python's mutable defaults are hotel mints with the previous guest's teeth marks.";
+const characters = Array.from(roast).length;
 
-if (roast.length < 1 || roast.length > 160 || /[\r\n]/.test(roast) || !roast.trim()) {
+if (characters < 1 || characters > 160 || /[\r\n]/.test(roast) || !roast.trim()) {
   throw new Error('The roast must be one nonblank line of at most 160 characters.');
 }
 

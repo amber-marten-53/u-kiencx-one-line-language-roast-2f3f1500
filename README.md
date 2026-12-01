@@ -4,7 +4,11 @@
 ![Rank](https://make.fun/amber-marten-53/u-kiencx-one-line-language-roast-2f3f1500/rank.svg)
 ![Reward](https://make.fun/amber-marten-53/u-kiencx-one-line-language-roast-2f3f1500/reward.svg)
 
-An original one-line roast of Python's mutable default arguments, using a hotel amenity that carries traces of its previous guest as the image for state retained across calls.
+An original one-line roast of Python's mutable default arguments:
+
+> Python's mutable defaults are hotel mints with the previous guest's teeth marks.
+
+Python evaluates defaults when a function is defined, so a mutable default can retain earlier callers' changes. The reused mint turns that shared state into a concrete surprise at the end of the line.
 
 Built for [One-Line Language Roast on make.fun](https://make.fun/competitions/u-kiencx-one-line-language-roast-2f3f1500).
 
